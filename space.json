@@ -1,0 +1,8 @@
+{
+  "runtime": "static",
+  "platformVersion": 15,
+  "entry": "index.html",
+  "name": "Animated Interactive Horse",
+  "slug": "animated-interactive-horse",
+  "managedCronJobs": []
+}

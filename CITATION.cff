@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use animated-interactive-horse-space, please cite it as below."
+type: software
+title: animated-interactive-horse-space
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Animated interactive horse space. Backup snapshot of Muse space animated-interactive-horse, saved Dec 10 2026."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/animated-interactive-horse-space"
+url: "https://museaibot.github.io/animated-interactive-horse-space/"
+license: MIT
+keywords:
+  - museai
+  - museaibot

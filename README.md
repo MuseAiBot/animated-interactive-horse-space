@@ -2,8 +2,6 @@
 
 # Animated Interactive Horse
 
-![Animated Interactive Horse Space](assets/hero.svg)
-
 
 Backup snapshot of the Muse space `animated-interactive-horse`, saved **Dec 10, 2026**.
 
